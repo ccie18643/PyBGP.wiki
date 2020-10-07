@@ -1,0 +1,3 @@
+Sample log showing the connection collision detection in action...
+
+![](https://github.com/ccie18643/PyBGP/blob/master/wiki/ss01.png)
